@@ -1,7 +1,7 @@
 # Merhaba, ben Kerem 👋
 
 İzmir Yüksek Teknoloji Enstitüsü (İYTE) **Bilgisayar Mühendisliği** 3. sınıf öğrencisiyim.
-Öğrendiklerimi küçük ama bitmiş projelere dönüştürerek burada biriktiriyorum.
+Öğrendiklerimi projelere dönüştürerek burada biriktiriyorum.
 
 ## 🔭 Şu an
 - Yeni projeler geliştiriyorum, repoları sırayla dolduruyorum
